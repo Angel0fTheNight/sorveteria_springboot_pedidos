@@ -1,47 +1,70 @@
-# 🍨 Sorveteria - Sistema de Pedidos (Spring Boot)
+# ☕ Sistema de Pedidos — Sorveteria
 
-Este projeto é um sistema de **pedidos para uma sorveteria**, desenvolvido em **Java com Spring Boot**.  
-O objetivo é gerenciar pedidos de clientes de forma simples, servindo como base para estudo e evolução futura.
+API REST para gerenciamento de pedidos de uma sorveteria, desenvolvida com **Spring Boot**.
 
----
+-----
 
-## 🚀 Tecnologias utilizadas
-- **Java 17+**  
-- **Spring Boot**  
-  - Spring Web  
-  - Spring Data JPA  
-- **Maven** para gerenciamento de dependências  
-- **IntelliJ IDEA** como IDE principal  
-- **Banco de Dados** (a definir/configurar — suporte a MySQL ou H2 para testes)
+## 📋 Sobre o Projeto
 
----
+Projeto acadêmico de back-end que simula o sistema de pedidos de uma sorveteria. A API permite criar, consultar, atualizar e remover pedidos, seguindo os princípios REST.
 
-## 📂 Estrutura inicial
-Até o momento, o projeto conta com a seguinte organização:
+-----
 
-- `src/main/java`  
-  - Pacotes do sistema (controllers, services, models, repositories)  
-- `src/main/resources`  
-  - Arquivo `application.properties` para configuração  
-- `pom.xml`  
-  - Dependências do Spring Boot e plugins do Maven  
+## ✨ Funcionalidades
 
----
+- ✅ CRUD completo de pedidos
+- ✅ Endpoints REST documentados
+- ✅ Arquitetura em camadas (Controller, Service, Repository)
 
-## 🛠️ Funcionalidades já iniciadas
-- Estrutura básica do projeto criada com Spring Boot.  
-- Definição de entidades iniciais relacionadas a **Pedidos**.  
-- Configuração inicial para uso de JPA e persistência de dados.  
-- Organização de pacotes seguindo o padrão MVC (Model, View, Controller).  
+-----
 
----
+## 🛠️ Tecnologias
 
-## 📌 Próximos passos
-- Finalizar as entidades (Cliente, Pedido, Produto/Sabor).  
-- Implementar os repositórios (Spring Data JPA).  
-- Criar endpoints REST para cadastro e listagem de pedidos.  
-- Adicionar persistência em banco relacional (ex.: MySQL).  
-- Implementar testes unitários.  
-- Documentar rotas com Swagger/OpenAPI.  
+|Tecnologia |Uso                          |
+|-----------|-----------------------------|
+|Java       |Linguagem principal          |
+|Spring Boot|Framework back-end           |
+|Maven      |Gerenciamento de dependências|
+|REST API   |Padrão de comunicação        |
 
----
+-----
+
+## 🚀 Como Rodar
+
+### Pré-requisitos
+
+- Java 17+
+- Maven
+
+### Passos
+
+```bash
+# Clone o repositório
+git clone https://github.com/Angel0fTheNight/sorveteria_springboot_pedidos.git
+
+# Entre na pasta
+cd sorveteria_springboot_pedidos
+
+# Execute com Maven
+mvn spring-boot:run
+```
+
+A API estará disponível em `http://localhost:8080`
+
+-----
+
+## 📡 Endpoints
+
+|Método|Rota           |Descrição             |
+|------|---------------|----------------------|
+|GET   |`/pedidos`     |Lista todos os pedidos|
+|GET   |`/pedidos/{id}`|Busca pedido por ID   |
+|POST  |`/pedidos`     |Cria novo pedido      |
+|PUT   |`/pedidos/{id}`|Atualiza pedido       |
+|DELETE|`/pedidos/{id}`|Remove pedido         |
+
+-----
+
+## 👨‍💻 Autor
+
+**Cauan Augusto** — [GitHub](https://github.com/Angel0fTheNight) · [LinkedIn](https://linkedin.com/in/cauan-augusto198b48325)
